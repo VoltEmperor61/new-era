@@ -23,7 +23,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/9vTsOLXRfbCrcO0CN">
+  <a href="https://share.google/CSnvibmXqHRQIe8cT">
     <img src="https://img.shields.io/badge/Download%20Now-7B1FA2?style=for-the-badge&logo=github&labelColor=1A1A1A&color=7B1FA2" alt="Download" />
   </a>
 </div>
@@ -126,7 +126,7 @@ Wait 10–30 seconds, then restart your computer to finalize activation.
 
 <!-- BUTTON 2 -->
 <div align="center">
-  <a href="https://share.google/9vTsOLXRfbCrcO0CN">
+  <a href="https://share.google/CSnvibmXqHRQIe8cT">
     <img src="https://img.shields.io/badge/Get%20Started-7B1FA2?style=for-the-badge&logo=github&labelColor=1A1A1A&color=7B1FA2" alt="Download" />
   </a>
 </div>
@@ -231,7 +231,7 @@ Restart the app and try again. If the problem persists, switch to Legacy Mode in
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/9vTsOLXRfbCrcO0CN">
+  <a href="https://share.google/CSnvibmXqHRQIe8cT">
     <img src="https://img.shields.io/badge/Try%20Now-7B1FA2?style=for-the-badge&logo=github&labelColor=1A1A1A&color=7B1FA2" alt="Download" />
   </a>
 </div>
